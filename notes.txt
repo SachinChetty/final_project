@@ -1,4 +1,4 @@
-First line
+First line is bad
 Second line
 git tracks changes
 branches allow parallel work
