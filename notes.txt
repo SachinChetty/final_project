@@ -1,2 +1,5 @@
-First line
+First line is bad
 Second line
+git tracks changes
+branches allow parallel work
+i am going home late today 
